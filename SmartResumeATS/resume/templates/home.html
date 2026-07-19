@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resume Generator</title>
+</head>
+<body>
+
+<h2>Smart Resume Generator</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save Resume</button>
+</form>
+
+</body>
+</html>
