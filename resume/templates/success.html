@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Result</title>
+</head>
+<body>
+
+<h2>Resume Saved Successfully!</h2>
+
+<h3>ATS Score: {{ score }}%</h3>
+
+<p><b>Matched Skills:</b></p>
+
+<ul>
+{% for skill in matched %}
+    <li>{{ skill }}</li>
+{% endfor %}
+</ul>
+
+<a href="/">Create Another Resume</a>
+<a href="/dashboard/" class="btn btn-primary">
+    Go to Dashboard
+</a>
+
+</body>
+</html>
